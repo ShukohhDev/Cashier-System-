@@ -1,0 +1,10 @@
+# Sistem operasi & editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+
+# File sementara, log, & dokumen laporan
+*.log
+*.docx
+report_assets/
