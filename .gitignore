@@ -1,10 +1,5 @@
-# Sistem operasi & editor
+# File sistem operasi & pengaturan editor
 .DS_Store
 Thumbs.db
 desktop.ini
 .vscode/
-
-# File sementara, log, & dokumen laporan
-*.log
-*.docx
-report_assets/
