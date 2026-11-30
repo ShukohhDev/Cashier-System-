@@ -7,48 +7,49 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <!-- Kumpulan Ikon SVG yang Dipakai Berulang -->
+  <svg aria-hidden="true" style="display:none">
+    <defs>
+      <symbol id="icon-cart" viewBox="0 0 24 24">
+        <circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle>
+        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+      </symbol>
+      <symbol id="icon-doc" viewBox="0 0 24 24">
+        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+        <polyline points="14 2 14 8 20 8"></polyline>
+        <line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline>
+      </symbol>
+      <symbol id="icon-trash" viewBox="0 0 24 24">
+        <polyline points="3 6 5 6 21 6"></polyline>
+        <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path>
+      </symbol>
+      <symbol id="icon-reset" viewBox="0 0 24 24">
+        <polyline points="1 4 1 10 7 10"></polyline><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path>
+      </symbol>
+    </defs>
+  </svg>
+
   <div class="pos-app">
-    <!-- RAGAM DIALOG d: SISTEM MENU (Sidebar Navigasi) -->
+    <!-- SIDEBAR MENU (RAGAM DIALOG d) -->
     <aside class="sidebar">
       <div class="brand">
         <img src="logo.png" alt="Home Made Logo" class="brand-logo">
-        <div class="brand-text">
-          <h2>Home Made</h2>
-          <p>Cafe & Bakery</p>
-        </div>
+        <div class="brand-text"><h2>Home Made</h2><p>Cafe &amp; Bakery</p></div>
       </div>
       <nav class="menu-list">
-        <button class="menu-btn active" data-page="page-kasir">
-          <svg class="svg-icon" viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
-          <span>Kasir</span>
-        </button>
-        <button class="menu-btn" data-page="page-produk">
-          <svg class="svg-icon" viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
-          <span>Data Produk</span>
-        </button>
-        <button class="menu-btn" data-page="page-riwayat">
-          <svg class="svg-icon" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
-          <span>Riwayat</span>
-        </button>
-        <button class="menu-btn" data-page="page-laporan">
-          <svg class="svg-icon" viewBox="0 0 24 24"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
-          <span>Laporan</span>
-        </button>
-        <button class="menu-btn" data-page="page-terminal">
-          <svg class="svg-icon" viewBox="0 0 24 24"><polyline points="4 17 10 11 4 5"></polyline><line x1="12" y1="19" x2="20" y2="19"></line></svg>
-          <span>Terminal Dialog</span>
-        </button>
+        <button class="menu-btn active" data-page="page-kasir"><svg class="svg-icon" viewBox="0 0 24 24"><use href="#icon-cart"></use></svg><span>Kasir</span></button>
+        <button class="menu-btn" data-page="page-produk"><svg class="svg-icon" viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg><span>Data Produk</span></button>
+        <button class="menu-btn" data-page="page-riwayat"><svg class="svg-icon" viewBox="0 0 24 24"><use href="#icon-doc"></use></svg><span>Riwayat</span></button>
+        <button class="menu-btn" data-page="page-laporan"><svg class="svg-icon" viewBox="0 0 24 24"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg><span>Laporan</span></button>
+        <button class="menu-btn" data-page="page-terminal"><svg class="svg-icon" viewBox="0 0 24 24"><polyline points="4 17 10 11 4 5"></polyline><line x1="12" y1="19" x2="20" y2="19"></line></svg><span>Terminal Dialog</span></button>
       </nav>
-      <div class="sidebar-footer">
-        <div class="badge-status">Online (v1.0)</div>
-      </div>
+      <div class="sidebar-footer"><div class="badge-status">Online (v1.0)</div></div>
     </aside>
 
     <!-- KONTEN UTAMA -->
     <main class="main-content">
-      <!-- HEADER ATAS: OMNIBOX & NOTIFIKASI -->
+      <!-- HEADER OMNIBOX (RAGAM DIALOG a) -->
       <header class="top-header">
-        <!-- RAGAM DIALOG a: PERINTAH TUNGGAL (Command Line Omnibox) -->
         <div class="omnibox-wrapper">
           <svg class="svg-icon omni-icon" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
           <input type="text" id="omnibox" placeholder="Ketik perintah (/tambah, /kurang, /diskon, /void, /cari, /bayar)..." autocomplete="off">
@@ -57,13 +58,12 @@
         <div id="statusAlert" class="status-alert">Sistem siap digunakan.</div>
       </header>
 
-      <!-- HALAMAN 1: KASIR (Layar Utama) -->
+      <!-- HALAMAN 1: KASIR -->
       <section id="page-kasir" class="page-section active">
         <div class="kasir-grid">
-          <!-- KOLOM KIRI: KATALOG PRODUK -->
           <div class="catalog-panel">
             <div class="filter-bar">
-              <!-- RAGAM DIALOG c: BAHASA ALAMI (Pencarian Kalimat Alami) -->
+              <!-- Pencarian Bahasa Alami (RAGAM DIALOG c) -->
               <div class="nlp-search-box">
                 <svg class="svg-icon" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
                 <input type="text" id="nlpSearchInput" placeholder="Bahasa Alami: 'Cari kopi di atas 10 ribu', 'Tambah 2 roti', 'Termurah'...">
@@ -75,50 +75,20 @@
                 <button class="chip" data-category="Makanan">Makanan</button>
               </div>
             </div>
-
-            <!-- RAGAM DIALOG f & i: KATALOG BERBASIS KARTU GRAFIS (DRAG & DROP h) -->
-            <div class="product-grid" id="productGrid">
-              <!-- Kartu produk di-generate via JavaScript -->
-            </div>
+            <div class="product-grid" id="productGrid"></div>
           </div>
 
-          <!-- KOLOM KANAN: KERANJANG BELANJA (DROP ZONE) -->
-          <!-- RAGAM DIALOG h: MANIPULASI LANGSUNG (Drag & Drop Zone) -->
+          <!-- Keranjang Belanja & Drag-Drop (RAGAM DIALOG h) -->
           <div class="cart-panel" id="cartDropZone">
             <div class="cart-header">
-              <h3>
-                <svg class="svg-icon" viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
-                <span>Keranjang</span>
-              </h3>
-              <!-- RAGAM DIALOG f: IKON HAPUS -->
-              <button id="btnEmptyCart" class="btn-sm btn-danger" title="Kosongkan Keranjang">
-                <svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path></svg>
-                <span>Kosongkan</span>
-              </button>
+              <h3><svg class="svg-icon" viewBox="0 0 24 24"><use href="#icon-cart"></use></svg><span>Keranjang</span></h3>
+              <button id="btnEmptyCart" class="btn-sm btn-danger" title="Kosongkan Keranjang"><svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><use href="#icon-trash"></use></svg><span>Kosongkan</span></button>
             </div>
-
-            <div class="cart-items" id="cartItemsContainer">
-              <!-- Diisi via JavaScript -->
-            </div>
-
+            <div class="cart-items" id="cartItemsContainer"></div>
             <div class="cart-summary">
-              <div class="summary-row">
-                <span>Subtotal</span>
-                <span id="subtotalText">Rp 0</span>
-              </div>
-              <div class="summary-row">
-                <span>Diskon (%)</span>
-                <div class="discount-input-wrapper">
-                  <input type="number" id="discountInput" min="0" max="100" value="0">
-                  <span>%</span>
-                </div>
-              </div>
-              <div class="summary-row total-row">
-                <span>Total Bayar</span>
-                <span id="totalText">Rp 0</span>
-              </div>
-
-              <!-- RAGAM DIALOG g: PEMICU SISTEM PENJENDELAAN (Modal) -->
+              <div class="summary-row"><span>Subtotal</span><span id="subtotalText">Rp 0</span></div>
+              <div class="summary-row"><span>Diskon (%)</span><div class="discount-input-wrapper"><input type="number" id="discountInput" min="0" max="100" value="0"><span>%</span></div></div>
+              <div class="summary-row total-row"><span>Total Bayar</span><span id="totalText">Rp 0</span></div>
               <button id="btnOpenPayment" class="btn-checkout" disabled>
                 <svg class="svg-icon" viewBox="0 0 24 24"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect><line x1="1" y1="10" x2="23" y2="10"></line></svg>
                 <span>Lanjut ke Pembayaran</span>
@@ -128,47 +98,23 @@
         </div>
       </section>
 
-      <!-- HALAMAN 2: MASTER DATA PRODUK -->
-      <!-- RAGAM DIALOG e: PENGISIAN FORMULIR (Form Filling) -->
+      <!-- HALAMAN 2: DATA PRODUK (RAGAM DIALOG e) -->
       <section id="page-produk" class="page-section">
         <div class="section-title">
           <h2 id="formHeaderTitle">Master Data Produk</h2>
           <p>Pengisian formulir untuk penambahan dan pengeditan menu toko Home Made.</p>
         </div>
-
         <div class="form-container">
           <form id="productForm" class="styled-form">
             <div class="form-grid">
-              <div class="form-group">
-                <label for="prodCode">Kode Barang</label>
-                <input type="text" id="prodCode" placeholder="Contoh: K007" required>
-              </div>
-              <div class="form-group">
-                <label for="prodName">Nama Produk</label>
-                <input type="text" id="prodName" placeholder="Contoh: Caramel Macchiato" required>
-              </div>
-              <div class="form-group">
-                <label for="prodCategory">Kategori</label>
-                <select id="prodCategory" required>
-                  <option value="Minuman">Minuman</option>
-                  <option value="Makanan">Makanan</option>
-                </select>
-              </div>
-              <div class="form-group">
-                <label for="prodPrice">Harga Satuan (Rp)</label>
-                <input type="number" id="prodPrice" min="0" placeholder="20000" required>
-              </div>
-              <div class="form-group">
-                <label for="prodStock">Stok Barang</label>
-                <input type="number" id="prodStock" min="0" placeholder="20" required>
-              </div>
-              <div class="form-group">
-                <label for="prodImage">Nama File Foto (di folder images/)</label>
-                <input type="text" id="prodImage" placeholder="Contoh: caramel.jpg">
-              </div>
+              <div class="form-group"><label for="prodCode">Kode Barang</label><input type="text" id="prodCode" placeholder="Contoh: K007" required></div>
+              <div class="form-group"><label for="prodName">Nama Produk</label><input type="text" id="prodName" placeholder="Contoh: Caramel Macchiato" required></div>
+              <div class="form-group"><label for="prodCategory">Kategori</label><select id="prodCategory" required><option value="Minuman">Minuman</option><option value="Makanan">Makanan</option></select></div>
+              <div class="form-group"><label for="prodPrice">Harga Satuan (Rp)</label><input type="number" id="prodPrice" min="0" placeholder="20000" required></div>
+              <div class="form-group"><label for="prodStock">Stok Barang</label><input type="number" id="prodStock" min="0" placeholder="20" required></div>
+              <div class="form-group"><label for="prodImage">Nama File Foto (di folder images/)</label><input type="text" id="prodImage" placeholder="Contoh: caramel.jpg"></div>
             </div>
             <div class="form-actions">
-              <!-- RAGAM DIALOG f: IKON SIMPAN / UPDATE -->
               <button type="submit" id="btnSubmitProduct" class="btn-primary">
                 <svg class="svg-icon" viewBox="0 0 24 24"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"></path><polyline points="17 21 17 13 7 13 7 21"></polyline><polyline points="7 3 7 8 15 8"></polyline></svg>
                 <span id="btnSubmitLabel">Simpan Produk</span>
@@ -178,24 +124,11 @@
             </div>
           </form>
         </div>
-
         <div class="table-card">
           <h3>Daftar Menu Tersimpan (localStorage)</h3>
           <table class="styled-table" id="productTable">
-            <thead>
-              <tr>
-                <th>Foto</th>
-                <th>Kode</th>
-                <th>Nama Menu</th>
-                <th>Kategori</th>
-                <th>Harga</th>
-                <th>Stok</th>
-                <th style="min-width: 140px;">Aksi</th>
-              </tr>
-            </thead>
-            <tbody id="productTableBody">
-              <!-- Diisi via JavaScript -->
-            </tbody>
+            <thead><tr><th>Foto</th><th>Kode</th><th>Nama Menu</th><th>Kategori</th><th>Harga</th><th>Stok</th><th style="min-width:140px;">Aksi</th></tr></thead>
+            <tbody id="productTableBody"></tbody>
           </table>
         </div>
       </section>
@@ -203,114 +136,56 @@
       <!-- HALAMAN 3: RIWAYAT TRANSAKSI -->
       <section id="page-riwayat" class="page-section">
         <div class="section-header-flex">
-          <div class="section-title">
-            <h2>Riwayat Transaksi</h2>
-            <p>Daftar transaksi penjualan yang telah berhasil diselesaikan dan tersimpan.</p>
-          </div>
-          <button id="btnResetHistory" class="btn-sm btn-danger" title="Kosongkan seluruh riwayat transaksi">
-            <svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><polyline points="1 4 1 10 7 10"></polyline><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path></svg>
-            <span>Reset Riwayat Transaksi</span>
-          </button>
+          <div class="section-title"><h2>Riwayat Transaksi</h2><p>Daftar transaksi penjualan yang telah berhasil diselesaikan dan tersimpan.</p></div>
+          <button id="btnResetHistory" class="btn-sm btn-danger" title="Kosongkan seluruh riwayat transaksi"><svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><use href="#icon-reset"></use></svg><span>Reset Riwayat Transaksi</span></button>
         </div>
         <div class="table-card">
           <table class="styled-table" id="historyTable">
-            <thead>
-              <tr>
-                <th>No. Struk</th>
-                <th>Waktu</th>
-                <th>Item Terjual</th>
-                <th>Total Belanja</th>
-                <th>Metode</th>
-                <th>Aksi</th>
-              </tr>
-            </thead>
-            <tbody id="historyTableBody">
-              <!-- Diisi via JavaScript -->
-            </tbody>
+            <thead><tr><th>No. Struk</th><th>Waktu</th><th>Item Terjual</th><th>Total Belanja</th><th>Metode</th><th>Aksi</th></tr></thead>
+            <tbody id="historyTableBody"></tbody>
           </table>
         </div>
       </section>
 
-      <!-- HALAMAN 4: LAPORAN & DASHBOARD INTERAKTIF -->
-      <!-- RAGAM DIALOG i: ANTARMUKA BERBASIS INTERAKSI GRAFIS (Interactive Chart + Tooltip) -->
+      <!-- HALAMAN 4: LAPORAN GRAFIK (RAGAM DIALOG i) -->
       <section id="page-laporan" class="page-section">
         <div class="section-header-flex">
-          <div class="section-title">
-            <h2>Laporan Pendapatan</h2>
-            <p>Interaksi grafis visual diagram batang. Arahkan kursor (*hover*) untuk melihat rincian.</p>
-          </div>
-          <button id="btnResetReports" class="btn-sm btn-danger" title="Kosongkan data omset & transaksi">
-            <svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><polyline points="1 4 1 10 7 10"></polyline><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path></svg>
-            <span>Reset Data Laporan</span>
-          </button>
+          <div class="section-title"><h2>Laporan Pendapatan</h2><p>Interaksi grafis visual diagram batang. Arahkan kursor (*hover*) untuk melihat rincian.</p></div>
+          <button id="btnResetReports" class="btn-sm btn-danger" title="Kosongkan data omset &amp; transaksi"><svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><use href="#icon-reset"></use></svg><span>Reset Data Laporan</span></button>
         </div>
-
         <div class="stats-cards">
-          <div class="stat-card">
-            <h4>Total Omset</h4>
-            <h3 id="statTotalSales">Rp 0</h3>
-          </div>
-          <div class="stat-card">
-            <h4>Total Transaksi</h4>
-            <h3 id="statTotalTrx">0 Transaksi</h3>
-          </div>
-          <div class="stat-card">
-            <h4>Total Item Terjual</h4>
-            <h3 id="statTotalItems">0 Pcs</h3>
-          </div>
+          <div class="stat-card"><h4>Total Omset</h4><h3 id="statTotalSales">Rp 0</h3></div>
+          <div class="stat-card"><h4>Total Transaksi</h4><h3 id="statTotalTrx">0 Transaksi</h3></div>
+          <div class="stat-card"><h4>Total Item Terjual</h4><h3 id="statTotalItems">0 Pcs</h3></div>
         </div>
-
         <div class="chart-container-card">
           <h3>Grafik Batang Penjualan Mingguan (Interactive Tooltip)</h3>
-          <div class="bar-chart" id="salesBarChart">
-            <!-- Batang-batang grafik digenerate via JavaScript -->
-          </div>
+          <div class="bar-chart" id="salesBarChart"></div>
           <div class="chart-x-labels" id="chartXLabels"></div>
         </div>
       </section>
 
-      <!-- HALAMAN 5: TERMINAL DIALOG (CLI & BAHASA PEMROGRAMAN) -->
-      <!-- RAGAM DIALOG b: BAHASA PEMROGRAMAN (Batch Script / Query Runner & Import/Export) -->
+      <!-- HALAMAN 5: TERMINAL DIALOG (RAGAM DIALOG b) -->
       <section id="page-terminal" class="page-section">
-        <div class="section-title">
-          <h2>Terminal Dialog Teks & Batch Query</h2>
-          <p>Dialog berbasis bahasa pemrograman (Batch Query) dan panduan baris perintah (CLI).</p>
-        </div>
-
+        <div class="section-title"><h2>Terminal Dialog Teks &amp; Batch Query</h2><p>Dialog berbasis bahasa pemrograman (Batch Query) dan panduan baris perintah (CLI).</p></div>
         <div class="terminal-grid">
-          <!-- PANEL BATCH QUERY RUNNER (b) -->
           <div class="card-panel">
             <h3>Dialog Bahasa Pemrograman (Batch Query)</h3>
             <p class="subtitle">Eksekusi kumpulan kode/query teks secara massal untuk memperbarui harga, stok, atau pencarian script.</p>
-            
             <div class="code-editor-wrapper">
               <label for="scriptEditor">Editor Kode Batch:</label>
               <textarea id="scriptEditor" rows="7" placeholder="// Contoh query yang didukung:&#10;SET_PRICE(&quot;K001&quot;, 20000);&#10;ADD_STOCK(&quot;M001&quot;, 10);&#10;ADD_PRODUCT(&quot;K003&quot;, &quot;Matcha Latte&quot;, &quot;Minuman&quot;, 22000, 15, &quot;matcha.jpg&quot;);&#10;SEARCH(&quot;kopi&quot;, &quot;&gt;&quot;, 10000);"></textarea>
             </div>
-            
             <div class="terminal-actions">
-              <button id="btnRunScript" class="btn-primary">
-                <svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
-                <span>Eksekusi Script</span>
-              </button>
-              <button id="btnExportData" class="btn-secondary" title="Export File JSON">
-                <svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" y1="3" x2="12" y2="15"></line></svg>
-                <span>Export JSON</span>
-              </button>
-              <label class="btn-secondary file-upload-label" title="Import File JSON">
-                <svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
-                <span>Import JSON</span>
-                <input type="file" id="importFileInput" accept=".json,.txt" style="display:none;">
-              </label>
+              <button id="btnRunScript" class="btn-primary"><svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg><span>Eksekusi Script</span></button>
+              <button id="btnExportData" class="btn-secondary" title="Export File JSON"><svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="17 8 12 3 7 8"></polyline><line x1="12" y1="3" x2="12" y2="15"></line></svg><span>Export JSON</span></button>
+              <label class="btn-secondary file-upload-label" title="Import File JSON"><svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg><span>Import JSON</span><input type="file" id="importFileInput" accept=".json,.txt" style="display:none;"></label>
             </div>
-            
             <div class="console-output" id="scriptConsole">Hasil eksekusi script akan muncul di sini...</div>
           </div>
 
-          <!-- PANDUAN LENGKAP COMMAND LINE (a) & BAHASA ALAMI (c) -->
           <div class="card-panel">
             <h3>Panduan Lengkap Ragam Dialog</h3>
-            
             <div class="guide-box">
               <h4>Perintah Tunggal CLI (Omnibox di Header):</h4>
               <ul>
@@ -326,7 +201,6 @@
                 <li><code>/bantuan</code> &rarr; Menampilkan daftar perintah</li>
               </ul>
             </div>
-
             <div class="guide-box">
               <h4>Pola Antarmuka Bahasa Alami (Pencarian Kasir):</h4>
               <ul>
@@ -342,85 +216,49 @@
     </main>
   </div>
 
-  <!-- RAGAM DIALOG g: SISTEM PENJENDELAAN (Modal Overlay Window) -->
-  <!-- MODAL 1: PEMBAYARAN KASIR -->
+  <!-- MODAL PEMBAYARAN & STRUK (RAGAM DIALOG g) -->
   <div id="paymentModal" class="modal-overlay">
     <div class="modal-box">
-      <div class="modal-header">
-        <h3>Pembayaran Transaksi</h3>
-        <button class="modal-close" id="btnClosePayment">&times;</button>
-      </div>
+      <div class="modal-header"><h3>Pembayaran Transaksi</h3><button class="modal-close" id="btnClosePayment" data-modal-close>&times;</button></div>
       <div class="modal-body">
-        <div class="payment-total-card">
-          <span>Total yang Harus Dibayar:</span>
-          <h2 id="modalTotalPay">Rp 0</h2>
-        </div>
-
+        <div class="payment-total-card"><span>Total yang Harus Dibayar:</span><h2 id="modalTotalPay">Rp 0</h2></div>
         <div class="form-group">
           <label>Metode Pembayaran:</label>
           <div class="payment-method-selector">
-            <label class="radio-card active">
-              <input type="radio" name="payMethod" value="Tunai" checked>
-              <span>Tunai (Cash)</span>
-            </label>
-            <label class="radio-card">
-              <input type="radio" name="payMethod" value="QRIS" id="methodQris">
-              <span>QRIS / E-Wallet</span>
-            </label>
+            <label class="radio-card active"><input type="radio" name="payMethod" value="Tunai" checked><span>Tunai (Cash)</span></label>
+            <label class="radio-card"><input type="radio" name="payMethod" value="QRIS" id="methodQris"><span>QRIS / E-Wallet</span></label>
           </div>
         </div>
-
         <div id="cashInputArea">
-          <div class="form-group">
-            <label for="cashReceived">Uang Diterima (Rp):</label>
-            <input type="number" id="cashReceived" placeholder="Masukkan jumlah uang..." min="0">
-          </div>
-          <!-- Tombol Cepat Nominal Uang -->
+          <div class="form-group"><label for="cashReceived">Uang Diterima (Rp):</label><input type="number" id="cashReceived" placeholder="Masukkan jumlah uang..." min="0"></div>
           <div class="quick-cash-row">
-            <button type="button" class="btn-chip" id="btnExactCash">Uang Pas</button>
+            <button type="button" class="btn-chip" id="btnExactCash" data-val="exact">Uang Pas</button>
             <button type="button" class="btn-chip" data-val="20000">Rp 20.000</button>
             <button type="button" class="btn-chip" data-val="50000">Rp 50.000</button>
             <button type="button" class="btn-chip" data-val="100000">Rp 100.000</button>
           </div>
-          <div class="change-display">
-            <span>Kembalian:</span>
-            <strong id="changeAmountText">Rp 0</strong>
-          </div>
+          <div class="change-display"><span>Kembalian:</span><strong id="changeAmountText">Rp 0</strong></div>
         </div>
       </div>
       <div class="modal-footer">
-        <button id="btnCancelPayment" class="btn-secondary">Batal</button>
-        <button id="btnConfirmPayment" class="btn-primary">
-          <svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
-          <span>Selesaikan Transaksi</span>
-        </button>
+        <button id="btnCancelPayment" class="btn-secondary" data-modal-close>Batal</button>
+        <button id="btnConfirmPayment" class="btn-primary"><svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Selesaikan Transaksi</span></button>
       </div>
     </div>
   </div>
 
-  <!-- MODAL 2: STRUK BELANJA SIAP CETAK (RAGAM DIALOG f: IKON PRINTER) -->
   <div id="receiptModal" class="modal-overlay">
     <div class="modal-box receipt-box">
-      <div class="modal-header">
-        <h3>Struk Pembayaran</h3>
-        <button class="modal-close" id="btnCloseReceipt">&times;</button>
-      </div>
-      <div class="modal-body" id="receiptPrintArea">
-        <!-- Konten struk kasir dihasilkan via JavaScript -->
-      </div>
+      <div class="modal-header"><h3>Struk Pembayaran</h3><button class="modal-close" id="btnCloseReceipt" data-modal-close>&times;</button></div>
+      <div class="modal-body" id="receiptPrintArea"></div>
       <div class="modal-footer">
-        <button id="btnPrintReceipt" class="btn-primary">
-          <svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
-          <span>Cetak Struk</span>
-        </button>
-        <button id="btnNewTransaction" class="btn-secondary">Transaksi Baru</button>
+        <button id="btnPrintReceipt" class="btn-primary"><svg class="svg-icon svg-icon-sm" viewBox="0 0 24 24"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg><span>Cetak Struk</span></button>
+        <button id="btnNewTransaction" class="btn-secondary" data-modal-close>Transaksi Baru</button>
       </div>
     </div>
   </div>
 
-  <!-- TOOLTIP INTERAKTIF UNTUK GRAFIK (RAGAM DIALOG i) -->
   <div id="chartTooltip" class="chart-tooltip"></div>
-
   <script src="script.js"></script>
 </body>
 </html>
