@@ -19,16 +19,17 @@ const INITIAL_PRODUCTS = [
 function simpanKeBrowser(kunci, data) { localStorage.setItem(kunci, JSON.stringify(data)); }
 
 const dataTersimpan = localStorage.getItem(KEY_PRODUCTS);
+const dataTransaksi = localStorage.getItem(KEY_TRANSACTIONS);
 let products = dataTersimpan ? JSON.parse(dataTersimpan) : INITIAL_PRODUCTS;
-let transactions = JSON.parse(localStorage.getItem(KEY_TRANSACTIONS)) || [];
+let transactions = (dataTransaksi && JSON.parse(dataTransaksi)) || [];
 let cart = [];
 let activeCategory = "Semua";
 let editingProductCode = null;
 
 if (!dataTersimpan) simpanKeBrowser(KEY_PRODUCTS, products);
 
-// Isi contoh transaksi 7 hari terakhir jika riwayat masih kosong (untuk grafik laporan)
-if (transactions.length === 0) {
+// Isi contoh transaksi 7 hari terakhir hanya saat pertama kali dibuka
+if (!dataTransaksi) {
   const today = new Date();
   for (let i = 6; i >= 0; i--) {
     const d = new Date(today);
