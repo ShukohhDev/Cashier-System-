@@ -226,11 +226,11 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
 .receipt-divider { border-top: 1px dashed #888; margin: 6px 0; }
 
 @media print {
-  body * { visibility: hidden; }
-  #receiptModal, #receiptModal * { visibility: visible; }
-  #receiptModal { position: absolute; left: 0; top: 0; background: transparent; padding: 0; }
-  .modal-header, .modal-footer { display: none !important; }
-  .receipt-ticket { box-shadow: none; border: none; width: 100%; }
+  body { min-height: auto; background: #ffffff; }
+  .pos-app, #paymentModal, #chartTooltip, .modal-header, .modal-footer { display: none !important; }
+  #receiptModal { position: static; display: block; height: auto; background: transparent; padding: 0; }
+  .receipt-box { border: none; box-shadow: none; margin: 0 auto; }
+  .receipt-ticket { border: none; padding: 8px; }
 }
 
 @media (max-width: 992px) {
